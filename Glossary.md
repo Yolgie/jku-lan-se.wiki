@@ -13,7 +13,7 @@ Contains vocabulary for development purposes, to define a standart for naming cl
 * Player - Synonym of _User_.
 * Clan [clan] - A group of one or many _Users_, that may intentionally sit together and play in gaming teams. A _Clan_ may have a reference to a _Block_ of _Seats_. By Default, a _Clan_ will be created, when a _User_ is registered and will have it's name. This name can be changed later (not null, unique) and other _Users_ may choin this _Clan_ instead of creating their own.
 * Seat [seat] - A single spot to sit. Can be connected to exaxtly one _User_ / Player and referenced by exactly one _Clan_.
-* Team [team] - A group of _User_s, that may participate in a _Tournament_. The size of a _Team_ (i.e.) the number of _Users_ in it depends on the size, given by the _Tournament_.  
+* Team [team] - A group of _Users_, that may participate in a _Tournament_. The size of a _Team_ (i.e.) the number of _Users_ in it depends on the size, given by the _Tournament_.  
 * Block [block] - Is a group of one or more _Seats_, that must belongs to exactly one _Clan_. 
 * Staff - _User_ with special _Permissions_ (_Roles_) they gain, when working in the LAN team, e.g. at the InfoPoint for user administration.
 * Role [role] - Combination of _Permissions_, a user may inherit. 
