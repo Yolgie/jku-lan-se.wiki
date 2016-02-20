@@ -3,7 +3,7 @@ This is the glossary for LAGanizer. It contains definitions of context sensitive
 The Glossary is a work in progress and may grow and change over time.
 
 ## Development glossary
-Contains voacabulary for development purposes, to define a standart for naming classes, variables and methods.
+Contains vocabulary for development purposes, to define a standart for naming classes, variables and methods.
 
 ### How to read
 * Vocab-as-spoken [definedClassName] - Definition with references to other _Class_es and/or _Vocabs_. 
@@ -27,6 +27,8 @@ Contains voacabulary for development purposes, to define a standart for naming c
 * ...
 
 ## External glossary
+Contains vocabulary for use in the frontend.
+ 
 ### How to read
 Name - Definition
 
