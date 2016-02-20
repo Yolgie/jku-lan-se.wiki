@@ -9,7 +9,7 @@ Contains vocabulary for development purposes, to define a standart for naming cl
 * Vocab-as-spoken [definedClassName] - Definition with references to other Classes and/or Vocabs. 
 
 ### Vocabulary
-* User [user] - Every person, registered to the LAGanizer Software, is a _User_, independent from functions in the team. A _User_ must be part of a _Clan_, can get _Role_s inheriting _Permission_s, and may be connected to exacly one _Seat_. A _Seat_, that is part of a _Block_ can only be occupied by a _User_, that belongs to the _Clan_, to whom the connected _Block_ belongs to.
+* User [user] - Every person, registered to the LAGanizer Software, is a _User_, independent from functions in the team. A _User_ must be part of a _Clan_, can get _Role_ s inheriting _Permission_s, and may be connected to exacly one _Seat_. A _Seat_, that is part of a _Block_ can only be occupied by a _User_, that belongs to the _Clan_, to whom the connected _Block_ belongs to.
 * Player - Synonym of _User_.
 * Clan [clan] - A group of one or many _Users_, that may intentionally sit together and play in gaming teams. A _Clan_ may have a reference to a _Block_ of _Seats_. By Default, a _Clan_ will be created, when a _User_ is registered and will have it's name. This name can be changed later (not null, unique) and other _Users_ may choin this _Clan_ instead of creating their own.
 * Seat [seat] - A single spot to sit. Can be connected to exaxtly one _User_/Player and referenced by exactly one _Clan_.
